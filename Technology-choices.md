@@ -21,8 +21,7 @@
 - trueNAS for NFS ?
 
 ## Kubernetes networking = CNI cluster Network Interface
-- Service mesh : ISTIO
-- CNI: eBPF based with cilium ?
+- CNI: cilium 👍 
 - reverse proxy which one?
 - load balancer or not?
    - if not we stick with NodePort” and “externalIPs” 
