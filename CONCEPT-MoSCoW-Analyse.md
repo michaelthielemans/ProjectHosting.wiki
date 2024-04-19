@@ -10,7 +10,7 @@
 	- of 3 public domainnames en geen subdomains.
 
 - Security voor klanten
-	- cloud flare implementatie
+	- cloud flare implementatie = filter ,public dns server zal pointen naar de cloudflare -> cloudflare doet een scan -> forward naar onze public IP.
 - automatisatie -> ansible of/en puppet?
 	- ansible = clientless
 	- puppet met client
