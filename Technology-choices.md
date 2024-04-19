@@ -1,6 +1,6 @@
 # On-prem or in the cloud??
 
-- study why we go on-prem?
+- finding arguments why we made a decision for cloud or on-prem
 
 ## Operating system we will use?
 - Debian 👍 
