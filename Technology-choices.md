@@ -1,19 +1,18 @@
-# On-prem or in the cloud?????
+# On-prem or in the cloud??
 
 - study why we go on-prem?
 
-# Operating system we will use?
-- Debian ?
-- ubuntu ?
-- rocky ?
-- a dedicated lightweight os oriented specifically for kubernetes ??
+## Operating system we will use?
+- Debian 👍 
+- ubuntu
+- OS specifically for Kubernetes like 'container linux' ?? -> better performance and lightweight but can add some complexity!
 
-# kubernetes deployment method?
+## kubernetes deployment method?
 - kubeAdm
 - rancher
 - kubespray
 
-# storage for the cluster
+## storage for the cluster
 - block storage or file persona storage
 - KubeFS ? (CNCF incubating state)
 - ROOK ? (CNCF graduate)
@@ -21,7 +20,7 @@
 - Ceph cluster ?
 - trueNAS for NFS ?
 
-# Kubernetes networking = CNI cluster Network Interface
+## Kubernetes networking = CNI cluster Network Interface
 - Service mesh : ISTIO
 - CNI: eBPF based with cilium ?
 - reverse proxy which one?
@@ -29,20 +28,20 @@
    - if not we stick with NodePort” and “externalIPs” 
    - if we choose for on-premise loadbalancer : MetalLB
 
-# automatisation
+## automatisation
 - ansible 👍 
      - in container or in vm ?
 - puppet ? really needed?
 - learning helm charts
 
-# Monitoring
+## Monitoring
 - Prometheus 👍 
 - optional grafana dashboard
 
-# key management and key vault
+## key management and key vault
 - hashicorp vault ?
 - SPIRE ??
 
-# CI/CD pipeline
+## CI/CD pipeline
 - argo CD
 - github actions
