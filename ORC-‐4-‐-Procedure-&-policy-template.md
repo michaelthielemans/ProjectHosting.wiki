@@ -3,10 +3,41 @@
 ### **Section 4: Operations Report Card**
 
 #### **1. Onboarding New Employees**
-- **Orientation Schedule:** Provide a detailed schedule for the first week.
-- **Training Program:** Outline the training process for new hires.
-- **Access Provisioning:** Describe the procedure for granting access to systems and VPN.
-- **Documentation:** List the documents that need to be read and signed.
+
+### **Orientation Schedule:**
+**Day 1: Welcome and Introduction**
+- 09:00 AM: Arrival and Welcome Coffee
+- 09:30 AM: Company Overview Presentation by HR
+- 10:30 AM: Office Tour with Team Lead
+- 11:30 AM: IT Setup and Email Account Creation
+- 12:30 PM: Lunch with Assigned Mentor
+- 01:30 PM: Introduction to Company Culture and Values
+- 02:30 PM: Health and Safety Briefing
+- 03:30 PM: Q&A Session with HR
+- 04:30 PM: End of Day Debrief with Mentor
+
+**Day 2-5: Departmental Training and Integration**
+- Mornings: Department-Specific Training Sessions
+- Afternoons: Hands-On Work with Mentor
+- Daily: End of Day Check-In with HR
+
+### **Training Program:**
+- **Week 1:** Introduction to Web Hosting Basics and Company Tools
+- **Week 2-4:** In-Depth Training on Company Services, Customer Support Protocols, and Technical Troubleshooting
+- **Week 5-8:** Shadowing Experienced Team Members and Handling Guided Tasks
+- **Ongoing:** Monthly Training Workshops on New Technologies and Best Practices
+
+### **Access Provisioning:**
+- **System Access:** HR will initiate the creation of user accounts on the first day.
+- **VPN Access:** IT department will provide VPN access credentials by the end of the first day.
+- **Security Training:** Mandatory security training must be completed before full system access is granted.
+
+### **Documentation:**
+- **Employee Handbook:** Must be read and acknowledged.
+- **Non-Disclosure Agreement (NDA):** To be signed to protect company information.
+- **Code of Conduct:** Agreement to be signed to uphold company standards.
+- **Emergency Contact Form:** To be filled out for safety protocols.
+
 
 #### **2. Offboarding Employees**
 - **Exit Interview:** Schedule and conduct an exit interview.
