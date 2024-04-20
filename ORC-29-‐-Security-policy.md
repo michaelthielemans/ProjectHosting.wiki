@@ -43,8 +43,6 @@ This policy applies to all employees, contractors, and third-party service provi
 Violations of this security policy by employees or contractors of [Your Webhosting Company Name] may result in disciplinary action, up to and including termination of employment or contracts. Third-party service providers found in violation may have their contracts terminated.
 
 
-
-Bron: Gesprek met Bing, 20-4-2024
 (1) OpsReportCard. https://www.opsreportcard.com/section/29.
 (2) Corporate investigations: The obligation to report suspicious .... https://www.cliffedekkerhofmeyr.com/en/news/publications/2019/Dispute/dispute-resolution-27-february-corporate-investigations-the-obligation-to-report-suspicious-transactions-in-terms-of-section-29-of-the-financial-intelligence-centre-act-no-38-of-2001.html.
 (3) What Is Operational Reporting? A Complete Guide | FineReport. https://www.finereport.com/en/reporting-tools/operational-report.html.
