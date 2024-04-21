@@ -36,11 +36,21 @@
 ## Monitoring
 - Prometheus 👍 
 - optional grafana dashboard
+- alertmanager
+- jeager
+- new relic
+- ELK stack
 
 ## key management and key vault
-- hashicorp vault ?
+- hashicorp vault + terraform ?
 - SPIRE ??
+- azure vault
+- google cloud key management service
+- AWS key management service
 
 ## CI/CD pipeline
 - argo CD
 - github actions
+- jenkins
+- gitLab
+- circleCI
