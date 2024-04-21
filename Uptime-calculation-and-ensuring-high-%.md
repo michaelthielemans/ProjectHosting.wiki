@@ -13,3 +13,9 @@ to ensure high uptime %:
 - response time (optimizing website and application code for fast response times - minimizing file sizes, database queries, using content delivery networks (CDNs) to cache and serve static content)
 - DDoS protection
 - backups
+
+#note
+where to get the data from (for how long the system was down)?
+- make stuff up
+- estimate
+- test during production phase
