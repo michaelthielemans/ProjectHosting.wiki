@@ -16,12 +16,13 @@ gaat dit over hosten van onze website of die van de klanten?
 - kubespray
 
 ## storage for the cluster
-- block storage or file persona storage
+- block storage? object storage? or file persona storage?
 - KubeFS ? (CNCF incubating state)
 - ROOK ? (CNCF graduate)
-- NFS shares ?
 - Ceph cluster ?
-- trueNAS for NFS ?
+- MINio - object storage
+- longhorn -> when using rancher
+- trueNAS can deliver block, object and file storage (S3,block zfs, ,NFS,..)
 
 ## Kubernetes networking = CNI cluster Network Interface
 - CNI: cilium 👍 
@@ -33,8 +34,9 @@ gaat dit over hosten van onze website of die van de klanten?
 ## automatisation
 - ansible 👍 
      - in container or in vm ?
-- puppet ? really needed?
-- learning helm charts
+     - try to do as much automation as possible with ansible
+     - install ansible AWX
+- puppet -> only if we have the spare time to deploy it.
 
 ## Monitoring
 - Prometheus 👍 
