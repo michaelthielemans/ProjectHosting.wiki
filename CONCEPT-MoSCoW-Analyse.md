@@ -1,5 +1,5 @@
 ### Must Haves:
-- Webhosting info pagina voor bestaande klanten
+- Webhosting info pagina voor klanten
 	- info omtrent prijs, beschikbare diensten,...
 - webhosting pagina waarop kmo's kunnen registreren inloggen en vervolgens contact kunnen opnemen met ons.
 - Monitoring -> met alerting indien services down zijn.
