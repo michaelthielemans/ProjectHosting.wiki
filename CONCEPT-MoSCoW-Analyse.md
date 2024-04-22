@@ -3,7 +3,6 @@
 	- info omtrent prijs, beschikbare diensten,...
 - webhosting pagina waarop kmo's kunnen registreren inloggen en vervolgens contact kunnen opnemen met ons.
 - Monitoring -> met alerting indien services down zijn.
-- een berekening van uptime. 99% ???????? 99,99 ?????
 - CA : letsencrypt
 - DNS : mogelijk met 1 domain-naam -> en dan eigen dns server??
 	- 1 domain naam gratis bij combell voor alle studenten
