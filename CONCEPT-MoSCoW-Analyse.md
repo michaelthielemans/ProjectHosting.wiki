@@ -1,4 +1,4 @@
-### Must Haves:
+## Must Haves:
 - Webhosting info pagina voor klanten
 	- info omtrent prijs, beschikbare diensten,...
 - webhosting pagina waarop kmo's kunnen registreren inloggen en vervolgens contact kunnen opnemen met ons.
@@ -13,14 +13,14 @@
 - automatisatie -> ansible of/en puppet?
 	- ansible = clientless
 	- puppet met client
+- Backups -> data restoren die per ongeluk verwijderd is
+- backups -> voor recovery na een systeem crash
 
-- Voor kleine ondernemingen:
+#### Voor kleine ondernemingen:
 	- Kant en klaar webwinkel kunnen leveren aan klant ( kleine KMO zonder IT kennis)
 	- klant moet items kunne toevoegen, editeren en wissen ( => basis gebruik van webwinkel)
-	- Backups -> data restoren die per ongeluk verwijderd is
-	- backups -> voor recovery na een systeem crash
 
-- voor middelgrote ondernemingen
+#### voor middelgrote ondernemingen
 	- uploaden van files via sftp of ftps of scp of ......
 	- databases aanmaken
 	- databases management
@@ -28,11 +28,11 @@
 	- nieuwe cms installeren ....
 
 
-### Should haves:
+## Should haves:
 - andere webstacks dan lamp , ( django, MEAN, asp??)
 
-### Could haves:
+## Could haves:
 
-### Won't haves
+## Won't haves
 - Windows based web platform
 - asp.net
