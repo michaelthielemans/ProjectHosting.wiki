@@ -1,4 +1,4 @@
-Standardized Process for Tracking User Requests via FreeScout [https://github.com/freescout-helpdesk/freescout]
+Standardized Process for Tracking User Requests via [FreeScout](https://github.com/freescout-helpdesk/freescout)
 
 1. **Identify the User Request**:
    - Verify the details of the user request and ensure that it is correctly identified and categorized within FreeScout.
