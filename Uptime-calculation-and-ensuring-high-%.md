@@ -13,13 +13,13 @@ Load Balancing:
 * -Programs/tools: Load balancers such as NGINX, HAProxy, or built-in load balancing services provided by cloud providers like AWS Elastic Load Balancing (ELB) or Google Cloud Load Balancer.
 
 Maintenance and Monitoring:
--Regularly perform software updates, security patches, and hardware checks to prevent potential issues.
--Monitor system health, performance metrics, and uptime/downtime using monitoring tools.
-Programs/tools: Monitoring solutions like Prometheus, Grafana, Nagios, Zabbix, or commercial tools like Datadog or New Relic.
+* -Regularly perform software updates, security patches, and hardware checks to prevent potential issues.
+* -Monitor system health, performance metrics, and uptime/downtime using monitoring tools.
+* Programs/tools: Monitoring solutions like Prometheus, Grafana, Nagios, Zabbix, or commercial tools like Datadog or New Relic.
 
 Automated Failover:
--Set up automated failover mechanisms to quickly detect and respond to failures by redirecting traffic to redundant systems.
--Programs/tools: Automated failover solutions provided by cloud providers, or custom scripts and configurations using tools like Kubernetes, Docker Swarm, or HashiCorp Consul.
+* -Set up automated failover mechanisms to quickly detect and respond to failures by redirecting traffic to redundant systems.
+* -Programs/tools: Automated failover solutions provided by cloud providers, or custom scripts and configurations using tools like Kubernetes, Docker Swarm, or HashiCorp Consul.
 
 Scalability:
 * -Scale horizontally by adding more servers to handle increased traffic and workload.
