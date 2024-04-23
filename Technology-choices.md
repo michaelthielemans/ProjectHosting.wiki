@@ -2,9 +2,6 @@
 
 - finding arguments why we made a decision for cloud or on-prem
 
-~ Jakub
-gaat dit over hosten van onze website of die van de klanten? 
-
 ## Operating system we will use?
 - Debian 👍 
 - ubuntu
