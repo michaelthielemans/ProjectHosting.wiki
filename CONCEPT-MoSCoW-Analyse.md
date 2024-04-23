@@ -32,6 +32,8 @@
 - andere webstacks dan lamp , ( django, MEAN, asp??)
 
 ## Could haves:
+- redundantie
+- documentatie
 
 ## Won't haves
 - Windows based web platform
