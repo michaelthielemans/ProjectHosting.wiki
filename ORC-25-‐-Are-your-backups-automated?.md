@@ -1,3 +1,16 @@
+Automatische backups zullen genomen worden op verschillende niveaus.
+
+## Niveau HyperVisor proxmox
+
+Elke Virtuele machine zal op bepaalde tijdstippen gebackuped worden. Onder er problemen optreden met een virtuele machine kan er snel een restore worden uitgevoerd van deze machine. De backups zullen worden opgeslagen op een NFS share buiten het productie cluster.
+
+## Niveau applicaties
+
+De persistent storage die gekoppeld is aan de productie applicatie zal door truenas worden aangeboden in de vorm van een NFS share. We zullen daarom ook truenas gebruiken om de backup jobs hiervan uit te voeren.
+
+
+## 'dedicated' kubernetes backup oplossing met Veeam Kasten K10
+
 Veeam Kasten K10 is een enterprise grade backup tool. Gratis versie mogelijk tot 5 nodes.
 Ondersteund een zeer brede waaier aan technologieën , verschillende cloud providers, ....
 Kan eenvoudig geïnstalleerd worden met een helm chart op je eigen cluster. https://charts.kasten.io/
