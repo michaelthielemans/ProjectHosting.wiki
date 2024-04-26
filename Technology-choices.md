@@ -9,7 +9,7 @@
 - OS specifically for Kubernetes like 'container linux' ?? -> better performance and lightweight but can add some complexity!
 
 ## kubernetes deployment method?
-- kubeAdm
+- kubeAdm <-
 - rancher
 - kubespray
 
@@ -20,7 +20,7 @@
 - Ceph cluster ?
 - MINio - object storage
 - longhorn -> when using rancher
-- trueNAS can deliver block, object and file storage (S3,block zfs, ,NFS,..)
+- trueNAS can deliver block, object and file storage (S3,block zfs, ,NFS,..).  <<<---
 
 ## Kubernetes networking = CNI cluster Network Interface
 - CNI: cilium 👍 
@@ -38,6 +38,7 @@
 
 ## Monitoring
 - Prometheus 👍 
+- network monitoring ....
 - optional grafana dashboard
 - alertmanager
 - jeager
@@ -53,7 +54,7 @@
 
 ## CI/CD pipeline
 - argo CD
-- github actions
+- github actions <--
 - jenkins
 - gitLab
 - circleCI
