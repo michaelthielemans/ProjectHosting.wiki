@@ -5,6 +5,7 @@
 ## Operating system we will use?
 - Debian 👍 
 - ubuntu
+- Rocky Linux
 - OS specifically for Kubernetes like 'container linux' ?? -> better performance and lightweight but can add some complexity!
 
 ## kubernetes deployment method?
@@ -12,8 +13,8 @@
 - rancher
 - kubespray
 
-## storage for the cluster
-- block storage? object storage? or file persona storage?
+## Storage for the cluster
+- Block storage? object storage? or file persona storage?
 - KubeFS ? (CNCF incubating state)
 - ROOK ? (CNCF graduate)
 - Ceph cluster ?
