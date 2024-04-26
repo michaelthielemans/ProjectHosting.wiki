@@ -1,6 +1,6 @@
-Ansible zal gebruikt worden om de initiële configuratie uit te voeren op het OS. Optioneel zullen we ook een puppet client installeren op alle hosts. die ervoor zal zorgen dat de host op ieder moment correct geconfigureerd blijven.
+Ansible zal gebruikt worden om de initiële configuratie uit te voeren op het OS. Optioneel zullen we ook een puppet client installeren op alle hosts. die ervoor zal zorgen dat de hosts op ieder moment correct geconfigureerd blijven.
 
-Puppet werkt met een pull-based architectuur. Op elke host moet er een client daemon worden geïnstalleerd. De client zal de nodige controles uitvoeren op vaste tijds intervallen. Configuratie gebeurt aan de hand van files met Domain-Specific Language (DSL)
+Puppet werkt met een pull-based architectuur. Op elke host moet er een client daemon worden geïnstalleerd. De client zal de nodige controles uitvoeren op vaste tijdsintervallen. Configuratie gebeurt aan de hand van files met Domain-Specific Language (DSL)
 
 #### Voordelen van ansible:
 - client-less
@@ -19,4 +19,3 @@ Puppet werkt met een pull-based architectuur. Op elke host moet er een client da
 
 #### nadelen van puppet:
 - een extra tool -> extra complexiteit
-- 
