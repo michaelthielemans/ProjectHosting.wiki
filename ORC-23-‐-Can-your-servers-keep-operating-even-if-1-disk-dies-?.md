@@ -1,1 +1,1 @@
-Alle harde schijven op de fysieke server hardware zijn in een RAID 6 geconfigureerd. Dit betekend dat binnen een drive bay van ... schijven er twee harde schijven zijn aangeduid als 'parity' disk. Wat wil zeggen dat er maximaal 2 harde schijven per drive bay defect mogen zijn zonder er data verlies zal optreden.
+Alle harde schijven op de fysieke server hardware zijn in een RAID 6 geconfigureerd. Dit betekend dat binnen een drive bay van 8 schijven er twee harde schijven mogen falen vooraleer er data loss zal plaatsvinden.
