@@ -1,7 +1,7 @@
-# Passbolt
-We use pass-bolt as our password vault.
-Is a web service that can be used without the need of a client program. Mobile app is available.
+#Kubernetes Vault
 
-There is a opensource community edition available. Docker-compose file and also a helm chart is available on their official website for easy installation. https://www.passbolt.com/ce/docker
+Om onze 'secrets', certificaten en wachtwoorden veilig op te slaan zullen we gebruik maken van Hashicorp vault.
 
-Other option is would be keepass.
+# Externe wachtwoord database
+
+Wachtwoorden voor de infrastructuur dienen ook opgeslagen te worden buiten de cluster omgeving. Indien het cluster zou 'crashen' moet de administrator nog steeds toegang te hebben tot de wachtwoorden. Elke administrator zal zijn wachtwoorden opslaan in een persoonlijke wachtwoord database. Een voorbeeld hiervan is Keepass.
