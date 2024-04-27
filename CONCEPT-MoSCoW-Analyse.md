@@ -1,5 +1,5 @@
 ## Must Haves:
-- Webhosting info pagina voor klanten
+- Webhosting info pagina voor onze eigen klanten
 	- info omtrent prijs, beschikbare diensten,...
 - webhosting pagina waarop kmo's kunnen registreren inloggen en vervolgens contact kunnen opnemen met ons.
 - Monitoring -> met alerting indien services down zijn.
@@ -18,8 +18,11 @@
 
 #### Voor kleine ondernemingen:
 	- Kant en klaar webwinkel kunnen leveren aan klant ( kleine KMO zonder IT kennis)
-	- klant moet items kunne toevoegen, editeren en wissen ( => basis gebruik van webwinkel)
+	- klant moet items kunnen toevoegen, editeren en wissen ( => basis gebruik van webwinkel)
 
+
+## Should haves:
+- andere webstacks dan lamp , ( django, MEAN, asp??)
 #### voor middelgrote ondernemingen
 	- uploaden van files via sftp of ftps of scp of ......
 	- databases aanmaken
@@ -27,14 +30,10 @@
 	- nieuwe webpagina aanmaken
 	- nieuwe cms installeren ....
 
-
-## Should haves:
-- andere webstacks dan lamp , ( django, MEAN, asp??)
-
 ## Could haves:
-- redundantie
-- documentatie
+- redundantie op 
 
 ## Won't haves
+- redundatie op alle niveaus
 - Windows based web platform
 - asp.net
