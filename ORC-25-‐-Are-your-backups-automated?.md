@@ -2,11 +2,11 @@ Automatische backups zullen genomen worden op verschillende niveaus.
 
 ## Niveau HyperVisor proxmox
 
-Elke Virtuele machine zal op bepaalde tijdstippen gebackuped worden. Onder er problemen optreden met een virtuele machine kan er snel een restore worden uitgevoerd van deze machine. De backups zullen worden opgeslagen op een NFS share buiten het productie cluster.
+Elke Virtuele machine zal op bepaalde tijdstippen gebackuped worden. Indien er problemen optreden met een virtuele machine kan er snel een restore worden uitgevoerd van deze machine. De backups zullen worden opgeslagen op een NFS share zowel binnen als buiten de server infrastructuur. Ook worden er backups opgeslagen voor lange tijd op externe media.
 
 ## Niveau applicaties
 
-De persistent storage die gekoppeld is aan de productie applicatie zal door truenas worden aangeboden in de vorm van een NFS share. We zullen daarom ook truenas gebruiken om de backup jobs hiervan uit te voeren.
+De persistent storage die gekoppeld is aan de productie applicatie zal door truenas worden aangeboden in de vorm van een NFS share. We zullen daarom ook truenas gebruiken om de backup jobs van de NFS shares uit te voeren.
 
 
 ## 'dedicated' kubernetes backup oplossing met Veeam Kasten K10
