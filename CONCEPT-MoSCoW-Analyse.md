@@ -1,39 +1,34 @@
 ## Must Haves:
-- Webhosting info pagina voor onze eigen klanten
-	- info omtrent prijs, beschikbare diensten,...
-- webhosting pagina waarop kmo's kunnen registreren inloggen en vervolgens contact kunnen opnemen met ons.
-- Monitoring -> met alerting indien services down zijn.
-- CA : letsencrypt
-- DNS : mogelijk met 1 domain-naam -> en dan eigen dns server??
-	- 1 domain naam gratis bij combell voor alle studenten
-	- of 3 public domainnames en geen subdomains.
 
-- Security voor klanten
-	- cloud flare implementatie = filter ,public dns server zal pointen naar de cloudflare -> cloudflare doet een scan -> forward naar onze public IP.
-- automatisatie -> ansible of/en puppet?
-	- ansible = clientless
-	- puppet met client
-- Backups -> data restoren die per ongeluk verwijderd is
-- backups -> voor recovery na een systeem crash
-
-#### Voor kleine ondernemingen:
-	- Kant en klaar webwinkel kunnen leveren aan klant ( kleine KMO zonder IT kennis)
-	- klant moet items kunnen toevoegen, editeren en wissen ( => basis gebruik van webwinkel)
+- Een website als uithangbord voor onze eigen diensten. Hierop presenteren we onszelf als een webhosting partner.
+ - bezoekers kunnen er informatie op terugvinden over de verschillende diensten die we leveren, prijzen, algemene informatie over ons.
+ - Nieuwe klanten kunnen door middel van een formulier contact met ons opnemen.
+- Een functionaliteit voorzien op onze webpagina waarop onze klanten kunnen inloggen en tickets registreren/opvolgen.
+- Het aanbieden van 'kant-en-klare' e-commerce services. Zodoende dat onze klanten meteen aan de slag kunnen om hun webwinkel uit te baten. Hierbij leggen we de focus op kleine ondernemingen met een beperkte IT-kennis.
+- We bieden LAMP georiënteerde web-stacks aan voor klanten die hun eigen PHP projecten willen laten hosten door ons.
+- Monitoring van de webapplicaties die op het productie cluster draaien
+- Monitoring met alerting zodat het technische team op de hoogte gebracht word indien er zich problemen voordoen.
+- Secure webservices SSL/TLS met registratie bij een erkende Certificate authority. Hierdoor kunnen we onze webservices aanbieden op een beveiligde manier.
+- Klanten kunnen bestanden uploaden op een veilige manier.
+- DNS registratie behandelen voor onze klanten.
+- Automatisatie van configuratie door middel van ansible.
 
 
 ## Should haves:
-- andere webstacks dan lamp , ( django, MEAN, asp??)
-#### voor middelgrote ondernemingen
-	- uploaden van files via sftp of ftps of scp of ......
-	- databases aanmaken
-	- databases management
-	- nieuwe webpagina aanmaken
-	- nieuwe cms installeren ....
+- Verbeterde security met behulp van cloudflare. Binnenkomende trafiek zal hierdoor gefilterd worden om externe aanvallen te voorkomen.
+- Documentatie voor de klanten/eindgebruikers
+- Technische Documentatie voor eigen team zoals installatie procedures, how-to's, extra commentaar bij config files.
+- Backups -> data restoren die door gebruikers/klanten per ongeluk verwijderd is
+- Backups -> om een recovery uit te voeren na een systeem crash
 
 ## Could haves:
-- redundantie op 
+- Het aanbieden van een webportaal waarop onze klanten kunnen inloggen en tickets aanmaken wanneer zij op problemen stuiten.
+- Automatisatie met puppet
+- Een CI/CD pipeline waarmee microservices/ applicaties in productie kunnen geplaatst worden.
+- Op vraag van de klant andere web-stacks aanbieden.
 
 ## Won't haves
-- redundatie op alle niveaus
+- Redundatie op alle niveaus zoals bijvoorbeeld een tweede datacenter in standby.
+- een infrastructuur gebouwd in een public cloud omgeving.
 - Windows based web platform
-- asp.net
+- asp.net gebaseerde webstack
